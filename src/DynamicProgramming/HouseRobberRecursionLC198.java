@@ -1,6 +1,6 @@
 package DynamicProgramming;
 import java.util.*;
-public class HouseRobberLC198 {
+public class HouseRobberRecursionLC198 {
     public static int amount(int[] arr, int idx){
         if(idx >= arr.length) return 0;
 
