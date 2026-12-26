@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="120"/>
 </p>
 
-<h1 align="center">🚀 JAVA_DSA</h1>
+<h1 align="center">🚀 JAVA DSA</h1>
 
 <p align="center">
   <b>Mastering Data Structures & Algorithms using Java</b><br>
